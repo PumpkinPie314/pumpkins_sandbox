@@ -1,0 +1,164 @@
+warning: virtual workspace defaulting to `resolver = "1"` despite one or more workspace members being on edition 2024 which implies `resolver = "3"`
+note: to keep the current resolver, specify `workspace.resolver = "1"` in the workspace root's manifest
+note: to use the edition 2024 resolver, specify `workspace.resolver = "3"` in the workspace root's manifest
+note: for more details see https://doc.rust-lang.org/cargo/reference/resolver.html#resolver-versions
+   0.018527876s  INFO prepare_target{force=false package_id=client v0.1.0 (/home/elijah/programing/pumpkins_playground/client) target="client"}: cargo::core::compiler::fingerprint: fingerprint error for client v0.1.0 (/home/elijah/programing/pumpkins_playground/client)/Check { test: false }/TargetInner { name: "client", doc: true, ..: with_path("/home/elijah/programing/pumpkins_playground/client/src/main.rs", Edition2024) }
+   0.018539758s  INFO prepare_target{force=false package_id=client v0.1.0 (/home/elijah/programing/pumpkins_playground/client) target="client"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/elijah/programing/pumpkins_playground/target/debug/.fingerprint/client-f6915b1e5b5ddce8/bin-client`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <E as anyhow::context::ext::StdError>::ext_context
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::prepare_target
+   3: cargo::core::compiler::compile
+   4: cargo::core::compiler::build_runner::BuildRunner::compile
+   5: cargo::ops::cargo_compile::compile_ws
+   6: cargo::ops::cargo_compile::compile_with_exec
+   7: cargo::ops::cargo_compile::compile
+   8: cargo::commands::check::exec
+   9: cargo::cli::Exec::exec
+  10: cargo::cli::main
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace
+  13: std::rt::lang_start::{{closure}}
+  14: std::rt::lang_start_internal
+  15: main
+  16: __libc_start_call_main
+  17: __libc_start_main_alias_1
+  18: _start
+   0.031805689s  INFO prepare_target{force=false package_id=client v0.1.0 (/home/elijah/programing/pumpkins_playground/client) target="client"}: cargo::core::compiler::fingerprint: fingerprint error for client v0.1.0 (/home/elijah/programing/pumpkins_playground/client)/Check { test: true }/TargetInner { name: "client", doc: true, ..: with_path("/home/elijah/programing/pumpkins_playground/client/src/main.rs", Edition2024) }
+   0.031819285s  INFO prepare_target{force=false package_id=client v0.1.0 (/home/elijah/programing/pumpkins_playground/client) target="client"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/elijah/programing/pumpkins_playground/target/debug/.fingerprint/client-dcdc88e192b2c626/test-bin-client`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <E as anyhow::context::ext::StdError>::ext_context
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::prepare_target
+   3: cargo::core::compiler::compile
+   4: cargo::core::compiler::build_runner::BuildRunner::compile
+   5: cargo::ops::cargo_compile::compile_ws
+   6: cargo::ops::cargo_compile::compile_with_exec
+   7: cargo::ops::cargo_compile::compile
+   8: cargo::commands::check::exec
+   9: cargo::cli::Exec::exec
+  10: cargo::cli::main
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace
+  13: std::rt::lang_start::{{closure}}
+  14: std::rt::lang_start_internal
+  15: main
+  16: __libc_start_call_main
+  17: __libc_start_main_alias_1
+  18: _start
+   0.031965769s  INFO prepare_target{force=false package_id=server v0.1.0 (/home/elijah/programing/pumpkins_playground/server) target="server"}: cargo::core::compiler::fingerprint: fingerprint error for server v0.1.0 (/home/elijah/programing/pumpkins_playground/server)/Check { test: false }/TargetInner { name: "server", doc: true, ..: with_path("/home/elijah/programing/pumpkins_playground/server/src/main.rs", Edition2024) }
+   0.031972532s  INFO prepare_target{force=false package_id=server v0.1.0 (/home/elijah/programing/pumpkins_playground/server) target="server"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/elijah/programing/pumpkins_playground/target/debug/.fingerprint/server-3e97dcd291a542c6/bin-server`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <E as anyhow::context::ext::StdError>::ext_context
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::prepare_target
+   3: cargo::core::compiler::compile
+   4: cargo::core::compiler::build_runner::BuildRunner::compile
+   5: cargo::ops::cargo_compile::compile_ws
+   6: cargo::ops::cargo_compile::compile_with_exec
+   7: cargo::ops::cargo_compile::compile
+   8: cargo::commands::check::exec
+   9: cargo::cli::Exec::exec
+  10: cargo::cli::main
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace
+  13: std::rt::lang_start::{{closure}}
+  14: std::rt::lang_start_internal
+  15: main
+  16: __libc_start_call_main
+  17: __libc_start_main_alias_1
+  18: _start
+   0.032091184s  INFO prepare_target{force=false package_id=server v0.1.0 (/home/elijah/programing/pumpkins_playground/server) target="server"}: cargo::core::compiler::fingerprint: fingerprint error for server v0.1.0 (/home/elijah/programing/pumpkins_playground/server)/Check { test: true }/TargetInner { name: "server", doc: true, ..: with_path("/home/elijah/programing/pumpkins_playground/server/src/main.rs", Edition2024) }
+   0.032098307s  INFO prepare_target{force=false package_id=server v0.1.0 (/home/elijah/programing/pumpkins_playground/server) target="server"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/elijah/programing/pumpkins_playground/target/debug/.fingerprint/server-da2e96469f5967e9/test-bin-server`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <E as anyhow::context::ext::StdError>::ext_context
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::prepare_target
+   3: cargo::core::compiler::compile
+   4: cargo::core::compiler::build_runner::BuildRunner::compile
+   5: cargo::ops::cargo_compile::compile_ws
+   6: cargo::ops::cargo_compile::compile_with_exec
+   7: cargo::ops::cargo_compile::compile
+   8: cargo::commands::check::exec
+   9: cargo::cli::Exec::exec
+  10: cargo::cli::main
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace
+  13: std::rt::lang_start::{{closure}}
+  14: std::rt::lang_start_internal
+  15: main
+  16: __libc_start_call_main
+  17: __libc_start_main_alias_1
+  18: _start
+   0.032219203s  INFO prepare_target{force=false package_id=shared v0.1.0 (/home/elijah/programing/pumpkins_playground/shared) target="shared"}: cargo::core::compiler::fingerprint: fingerprint error for shared v0.1.0 (/home/elijah/programing/pumpkins_playground/shared)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("shared", ["lib"], "/home/elijah/programing/pumpkins_playground/shared/src/lib.rs", Edition2024) }
+   0.032229082s  INFO prepare_target{force=false package_id=shared v0.1.0 (/home/elijah/programing/pumpkins_playground/shared) target="shared"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/elijah/programing/pumpkins_playground/target/debug/.fingerprint/shared-0630b82e3e936bee/lib-shared`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <E as anyhow::context::ext::StdError>::ext_context
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::prepare_target
+   3: cargo::core::compiler::compile
+   4: cargo::core::compiler::build_runner::BuildRunner::compile
+   5: cargo::ops::cargo_compile::compile_ws
+   6: cargo::ops::cargo_compile::compile_with_exec
+   7: cargo::ops::cargo_compile::compile
+   8: cargo::commands::check::exec
+   9: cargo::cli::Exec::exec
+  10: cargo::cli::main
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace
+  13: std::rt::lang_start::{{closure}}
+  14: std::rt::lang_start_internal
+  15: main
+  16: __libc_start_call_main
+  17: __libc_start_main_alias_1
+  18: _start
+   0.032345359s  INFO prepare_target{force=false package_id=shared v0.1.0 (/home/elijah/programing/pumpkins_playground/shared) target="shared"}: cargo::core::compiler::fingerprint: fingerprint error for shared v0.1.0 (/home/elijah/programing/pumpkins_playground/shared)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("shared", ["lib"], "/home/elijah/programing/pumpkins_playground/shared/src/lib.rs", Edition2024) }
+   0.032352493s  INFO prepare_target{force=false package_id=shared v0.1.0 (/home/elijah/programing/pumpkins_playground/shared) target="shared"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/elijah/programing/pumpkins_playground/target/debug/.fingerprint/shared-61f74159990f67bb/test-lib-shared`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <E as anyhow::context::ext::StdError>::ext_context
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::prepare_target
+   3: cargo::core::compiler::compile
+   4: cargo::core::compiler::build_runner::BuildRunner::compile
+   5: cargo::ops::cargo_compile::compile_ws
+   6: cargo::ops::cargo_compile::compile_with_exec
+   7: cargo::ops::cargo_compile::compile
+   8: cargo::commands::check::exec
+   9: cargo::cli::Exec::exec
+  10: cargo::cli::main
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace
+  13: std::rt::lang_start::{{closure}}
+  14: std::rt::lang_start_internal
+  15: main
+  16: __libc_start_call_main
+  17: __libc_start_main_alias_1
+  18: _start
+    Checking shared v0.1.0 (/home/elijah/programing/pumpkins_playground/shared)
+    Checking client v0.1.0 (/home/elijah/programing/pumpkins_playground/client)
+    Checking server v0.1.0 (/home/elijah/programing/pumpkins_playground/server)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
